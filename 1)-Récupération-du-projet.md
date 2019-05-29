@@ -1,5 +1,5 @@
 # Récupérer le dépôt git
-* Cloner le projet à partir de l'URL : https://github.com/TheoFRASSI/LogicGate-2018.git
+* Cloner le projet à partir de l'URL : https://github.com/theauriffaut/LogicGate.wiki.git
 * (Optionnel) Cloner le wiki localement : https://github.com/TheoFRASSI/LogicGate-2018.wiki.git
 
 # Installer Unity
